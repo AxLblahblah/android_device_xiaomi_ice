@@ -144,6 +144,7 @@ DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE := $(LOCAL_PATH)/compatibility_matrix
 # Properties
 TARGET_SYSTEM_PROP += device/xiaomi/ice/system.prop
 TARGET_VENDOR_PROP += device/xiaomi/ice/vendor.prop
+TARGET_PRODUCT_PROP += device/xiaomi/ice/product.prop
 
 # This should fix crash of Surface Flinger
 PRODUCT_VENDOR_PROPERTIES += \
@@ -155,7 +156,6 @@ PRODUCT_DEFAULT_PROPERTY_OVERRIDES += \
 
 # Rootdir
 PRODUCT_PACKAGES += \
-    fstab.enableswap \
     fstab.mt6761 \
     fstab.mt6761.ramdisk \
     init.cgroup.rc \
@@ -167,7 +167,6 @@ PRODUCT_PACKAGES += \
     init.mt6761.usb.rc \
     init.project.rc \
     init.sensor_1_0.rc \
-    init.zram.rc \
     init_connectivity.rc \
     init.insmod.sh \
     init.ago.rc \
