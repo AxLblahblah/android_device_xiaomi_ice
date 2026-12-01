@@ -129,4 +129,3 @@ vendor.rild.libargs=-d /dev/ttyC0
 vendor.rild.libpath=mtk-ril.so
 
 persist.sys.usb.config=adb
-ro.debuggable=1
