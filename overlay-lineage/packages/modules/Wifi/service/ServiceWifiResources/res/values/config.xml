@@ -2,4 +2,5 @@
 <resources>
     <bool name="config_wifiDriverSupportedNl80211RegChangedEvent" translatable="false">false</bool>
     <bool name="config_wifi_connected_mac_randomization_supported">true</bool>
+    <string name="wifi_tether_configure_ssid_default" translatable="false">Xiaomi Ice</string>
 </resources>
