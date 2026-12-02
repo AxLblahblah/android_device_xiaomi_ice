@@ -87,13 +87,6 @@ sh_binary {
 }
 
 prebuilt_etc {
-    name: "init.ago.rc",
-    src: "init.ago.rc",
-    sub_dir: "init/hw",
-    vendor: true,
-}
-
-prebuilt_etc {
     name: "init_connectivity.rc",
     src: "init_connectivity.rc",
     sub_dir: "init/hw",

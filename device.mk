@@ -170,7 +170,6 @@ PRODUCT_PACKAGES += \
     init.sensor_1_0.rc \
     init_connectivity.rc \
     init.insmod.sh \
-    init.ago.rc \
     init_connectivity.rc \
     ueventd.mt6761.rc
 
