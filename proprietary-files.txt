@@ -10,9 +10,6 @@ vendor/lib/libbwc.so
 vendor/lib/vendor.mediatek.hardware.audio@6.1.so
 vendor/lib/vendor.mediatek.hardware.audio@7.1.so
 
-# Audio (FX modules)
-vendor/lib/soundfx/libaudiopreprocessing_mtk.so
-
 # Audio configs
 etc/audio_effects.conf
 system_ext/etc/a2dp_audio_policy_configuration.xml
