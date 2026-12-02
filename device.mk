@@ -156,7 +156,6 @@ PRODUCT_DEFAULT_PROPERTY_OVERRIDES += \
 
 # Rootdir
 PRODUCT_PACKAGES += \
-    fstab.enableswap \
     fstab.mt6761 \
     fstab.mt6761.ramdisk \
     init.cgroup.rc \
