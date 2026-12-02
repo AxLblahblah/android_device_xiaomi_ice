@@ -589,5 +589,9 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_SYSTEM_DEFAULT_PROPERTIES += persist.vendor.recovery_update=true
 
+# Mobile data
+PRODUCT_PROPERTY_OVERRIDES += \
+    ro.com.android.mobiledata=false
+
 PRODUCT_PACKAGES += \
     libwifi-hal-wrapper-lib64-link
