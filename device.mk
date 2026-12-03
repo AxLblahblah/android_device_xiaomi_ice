@@ -356,12 +356,6 @@ PRODUCT_PACKAGES += \
     android.hardware.gnss@2.0.vendor \
     android.hardware.gnss@2.1.vendor
 
-# Lineage Health
-$(call soong_config_set,lineage_health,charging_control_charging_path,/sys/class/power_supply/battery/charging_enabled)
-$(call soong_config_set,lineage_health,charging_control_charging_enabled,1)
-$(call soong_config_set,lineage_health,charging_control_charging_disabled,0)
-$(call soong_config_set,lineage_health,charging_control_supports_bypass,false)
-
 # Power
 PRODUCT_PACKAGES += \
     android.hardware.power-service-mediatek \
@@ -539,10 +533,6 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_PACKAGES += \
     PowerOffAlarm
-
-# Lineage Health
-PRODUCT_PACKAGES += \
-    vendor.lineage.health-service.default
 
 PRODUCT_PROPERTY_OVERRIDES += \
     ro.surface_flinger.clear_slots_with_set_layer_buffer=true \
