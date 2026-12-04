@@ -2,3 +2,6 @@
 /data/per_boot(/.*)? u:object_r:per_boot_file:s0
 
 /(vendor|system/vendor)/bin/hw/android\.hardware\.bluetooth-service\.mediatek u:object_r:mtk_hal_bluetooth_exec:s0
+
+# mtkpower 1.2 no-op stub (replaces spinning mtkpower@1.0-service)
+/(vendor|system/vendor)/bin/hw/vendor\.mediatek\.hardware\.mtkpower@1\.2-service\.stub u:object_r:mtk_hal_power_exec:s0
