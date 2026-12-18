@@ -5,6 +5,7 @@ vendor.camera.mdp.dre.enable=0
 
 # Bluetooth
 bluetooth.profile.asha.central.enabled=false
+ro.vendor.bluetooth.workaround.spurious_le_create_connection=true
 
 # Display
 ro.hardware.egl=mtk
