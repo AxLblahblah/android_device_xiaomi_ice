@@ -5,6 +5,19 @@ vendor.camera.mdp.dre.enable=0
 
 # Bluetooth
 bluetooth.profile.asha.central.enabled=false
+bluetooth.profile.a2dp.source.enabled=true
+bluetooth.profile.avrcp.target.enabled=true
+bluetooth.profile.hfp.ag.enabled=true
+bluetooth.profile.hfp.hf.enabled=true
+bluetooth.profile.hid.host.enabled=true
+bluetooth.profile.hid.device.enabled=true
+bluetooth.profile.opp.enabled=true
+bluetooth.profile.pbap.server.enabled=true
+bluetooth.profile.pbap.client.enabled=true
+bluetooth.profile.map.server.enabled=true
+bluetooth.profile.map.client.enabled=true
+bluetooth.profile.bas.client.enabled=true
+ro.vendor.bluetooth.workaround.spurious_le_create_connection=true
 
 # Display
 ro.hardware.egl=mtk
